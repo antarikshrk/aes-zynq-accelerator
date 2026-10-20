@@ -1,6 +1,7 @@
 /*ECE 8903: FPGA Design and Verification
 AES Package: Contains all LUT ROMs, Helper Functions, and Matrix Functions
 */
+`timescale 1ns / 1ps
 package aes_pkg;
 
     /*LUT ROMs:*/
@@ -145,17 +146,17 @@ package aes_pkg;
         return data_out; 
     endfunction
 
-    function automatic data_4b4_t fourb_to_1b(input logic [31:0] data [0:3][0:0]);
+    function automatic data_4b4_t fourb_to_1b(input logic [31:0] data [0:10][0:3], input int row);
         data_4b4_t result;
         for (int i = 0; i < 4; i++) begin
-            result[i][0] = data[i][0][31:24];
-            result[i][1] = data[i][0][23:16];
-            result[i][2] = data[i][0][15:8];
-            result[i][3] = data[i][0][7:0];
+            result[0][i] = data[row][i][31:24];
+            result[1][i] = data[row][i][23:16];
+            result[2][i] = data[row][i][15:8];
+            result[3][i] = data[row][i][7:0];
         end
         return result;
     endfunction
-
+    
     //AddRoundKey: XORs each state byte with the matching round-key byte.
     function automatic state_t AddRoundKey(input state_t state, input key_t key);
         state_t state_out;
