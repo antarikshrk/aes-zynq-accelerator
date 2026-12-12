@@ -14,7 +14,7 @@ module key_schedule(
    input  logic        sys_clk,
    input  logic        sys_rst_n,
    input  logic        key_load,                  // Load key from GPIO registers
-   input  logic [127:0] key_in,
+   input  logic [127:0] key_in,                   
    output logic [31:0] key_rounds [0:10][0:3],    // [word][round]
    output logic        is_computing,              // To AXI Wrapper
    output logic        key_ready                  // Key Ready flag to AES RTL
@@ -78,7 +78,6 @@ module key_schedule(
         end
     end
 
-    /* ---------------- Flags ---------------- */
     assign is_computing = (current_state == KEY_COMPUTE);
     assign key_ready    = (current_state == KEY_LOAD);
 
