@@ -1,0 +1,90 @@
+# Ignore build output directory
+/build
+/export
+
+# Ignore object files and dependent files
+.o
+.d
+
+#Ignore logs folder and log files
+/logs
+.log
+
+#Ignore lock files
+.lock
+
+.bin
+.pdi
+.vitisWorkspace.json
+
+_ide/logs
+_ide/.wsdata
+
+# IDE and temporary files
+.ide/
+.rigel_lopper/
+.Xil/
+vitis_journal.py
+
+# Build artifacts
+build/
+export/
+logs/
+*.o
+*.d
+*.elf
+*.log
+*.lock
+*.jou
+*.bak
+*.bin
+*.pdi
+*.a
+
+# IDE and temporary files
+.ide/
+.rigel_lopper/
+.Xil/
+.vitisWorkspace.json
+vitis_journal.py
+compile_commands.json
+
+# Vitis IDE metadata (preserve version information)
+_ide/*
+!_ide/version.ini
+
+# Generated FSBL (if unmodified)
+/aes_wrapper/zynq_fsbl/
+
+# Generated BSP files (if unmodified)
+**/*_bsp/include/
+**/*_bsp/lib/
+**/*_bsp/hw_artifacts/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Generated standalone BSP directories
+**/bsp/libsrc/
+**/bsp/include/
+**/bsp/lib/
+**/bsp/hw_artifacts/
+
+# Generated editor caches
+.cache/
+*.idx
+
+# Generated Vitis debug artifacts
+**/_ide/bitstream/
+**/_ide/psinit/
+**/_ide/hwspec.checksum
+
+# Generated system device tree
+/aes_wrapper/hw/sdt/
+
+# Obsolete bitstream
+/aes_wrapper/hw/design_1_wrapper.bit
+
+# Editor configuration
+.clangd
