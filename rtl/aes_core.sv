@@ -107,8 +107,8 @@ module aes_core(
             state_0 [2][3] = aes_data_in[15:8];
             state_0 [3][3] = aes_data_in[7:0];
         end else begin
-            for (int i = 0; i < 3; i++) begin
-                for (int j = 0; j < 3; j++) begin
+            for (int i = 0; i < 4; i++) begin //Inferred latches one-off, fixed
+                for (int j = 0; j < 4; j++) begin
                     state_0[j][i] = 8'b0; 
                 end
             end
