@@ -47,4 +47,4 @@ Zynq PS -> AXI-Lite (key_gpio) -> Key Schedule -> 11 round keys -> AES Core
 
 ## Deadline
 
-Finished and tested on the board by **Dec 1, 2026**.
+Finished and tested on the board on **Dec 13, 2026**.
