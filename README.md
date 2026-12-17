@@ -7,3 +7,6 @@
 | [docs/specs.md](docs/specs.md) | Phases, verification requirements, session log |
 | [docs/rtl_issues.md](docs/rtl_issues.md) | Open RTL bugs and fixes |
 | [docs/verification_env.md](docs/verification_env.md) | UVM structure and how to run it |
+
+
+End-to-End Demo: https://youtu.be/rVLYM-FMa40
